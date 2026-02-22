@@ -1,0 +1,670 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Suncare Hospital</title>
+  </head>
+  <body>
+    <!-- header -->
+    <header class="w-full z-10000 bg-white fixed h-40">
+      <nav class="w-full h-40">
+        <div class="w-5/6 h-20 m-auto flex justify-between items-center">
+          <div class="w-60 cursor-pointer h-20 flex justify-between items-center">
+            <h1 class="text-5xl font-serif font-bold">
+              MED<span class="text-[#159EEC]">DICAL</span>
+            </h1>
+          </div>
+
+          <div class="w-200 h-20 font-sans flex justify-between items-center">
+            <div class="w-1/3 h-20 flex justify-between items-center">
+              <div class="w-1/3 h-20 flex justify-center items-center">
+                <img src="../photo/icon/phone.png" class="ml-8" alt="" />
+              </div>
+              <div class="w-2/3 h-20 flex flex-col justify-center items-start">
+                <p class="text-2xl">EMERGENCY</p>
+                <p class="text-1xl.5 text-[#159EEC]">(237)681-812-255</p>
+              </div>
+            </div>
+            <div class="w-1/3 h-20 flex justify-between items-center">
+              <div class="w-1/3 h-20 flex justify-center items-center">
+                <img src="../photo/icon/clock.png" class="ml-8" alt="" />
+              </div>
+              <div class="w-2/3 h-20 flex flex-col justify-center items-start">
+                <p class="text-2xl">WORK HOUR</p>
+                <p class="text-1xl.5 text-[#159EEC]">9:00 - 20:00 Everyday</p>
+              </div>
+            </div>
+            <div class="w-1/3 h-20 flex justify-between items-center">
+              <div class="w-1/3 h-20 flex justify-center items-center">
+                <img src="../photo/icon/location.png" class="ml-8" alt="" />
+              </div>
+              <div class="w-2/3 h-20 flex flex-col justify-center items-start">
+                <p class="text-2xl">LOCATION</p>
+                <p class="text-1xl.5 text-[#159EEC]">0123 some place</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="w-full h-20 bg-[#1F2B6C] m-auto flex justify-between items-center"
+        >
+          <div class="w-1/2 h-20 flex justify-start items-center ml-40">
+            <ul class="flex justify-start items-center gap-3.5 text-white ">
+              <li><a class="active:font-bold hover:text-amber-400" href="index.html">Home</a></li>
+              <li><a class="active:font-bold hover:text-amber-400" href="aboutUs.html">About us</a></li>
+              <li><a class="active:font-bold hover:text-amber-400" href="service.html">Services</a></li>
+              <li><a class="active:font-bold hover:text-amber-400" href="#">Doctor</a></li>
+              <li><a class="active:font-bold hover:text-amber-400" href="news.html">News</a></li>
+              <li><a class="active:font-bold hover:text-amber-400" href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="w-1/2 h-20 flex justify-end items-center mr-55">
+            <div class="w-2/4 h-20 flex justify-end items-center">
+              <div>
+                <img class="mr-5.5" src="../photo/icon/search.png" alt="" />
+              </div>
+              <button
+                class="w-40 h-12.5 bg-[#BFD2F8] text-[#1F2B6C] rounded-[40px] cursor-pointer hover:bg-amber-300 transation duration-400"
+              >
+                Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+
+    <!-- hero -->
+    <br /><br /><br /><br /><br /><br />
+    <section
+      class="w-full h-150 bg-[url(../photo/img/mainDoctor.png)] bg-cover bg-no-repeat relative flex justify-center items-center"
+    >
+      <div class="p-10 w-150 h-100 absolute top-25 left-40 z-10">
+        <p class="tracking-3 font-bold text-[#159EEC]">CARING FOR LIFE</p>
+        <h1 class="text-5xl text-[#1F2B6C] leading-15 font-serif font-medium">
+          Leading the Way <br />
+          in Medical Excellence
+        </h1>
+        <button
+          class="mt-5 text-[#1F2B6C] w-37.5 h-12.5 rounded-[30px] bg-[#BFD2F8] flex items-center justify-center"
+        >
+          Our Services
+        </button>
+      </div>
+      <div
+        class="w-248 h-25 flex justify-between items-center absolute top-138"
+      >
+        <div
+          class="w-79.25 h-full bg-[#1F2B6C] flex justify-center items-center"
+        >
+          <div class="w-2/3 h-full flex justify-center items-center">
+            <p class="text-white">Book an Appointment</p>
+          </div>
+          <div class="w-1/3 h-full flex justify-center items-center">
+            <img src="../photo/icon/39.-Calendar.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="w-79.25 h-full bg-[#BFD2F8] flex justify-center items-center"
+        >
+          <div class="w-2/3 h-full flex justify-center items-center">
+            <p class="text-white">Book an Appointment</p>
+          </div>
+          <div class="w-1/3 h-full flex justify-center items-center">
+            <img src="../photo/icon/27.-Team.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="w-79.25 h-full bg-[#159EEC] flex justify-center items-center"
+        >
+          <div class="w-2/3 h-full flex justify-center items-center">
+            <p class="text-white">Book an Appointment</p>
+          </div>
+          <div class="w-1/3 h-full flex justify-center items-center">
+            <img src="../photo/icon/15.-Cash.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <br /><br /><br /><br />
+
+
+
+    <!-- welcome to meddical -->
+    <section
+      class="w-164.5 h-50.25 mt-20 m-auto flex flex-col justify-center items-center"
+    >
+      <p class="font-bold tracking-wider uppercase text-[18px] text-[#159EEC]">
+        Welcome to meddical
+      </p>
+      <p class="font-bold text-[32px] font-serif text-[#1F2B6C]">
+        A Great Place to Receive Care
+      </p>
+      <p class="mt-10 mb-20 text-center">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+        placerat scelerisque tortor ornare ornare. Convallis felis vitae tortor
+        augue. Velit nascetur proin massa in. Consequat faucibus porttitor enim
+        et.
+      </p>
+      <div class="w-28 h-7 flex justify-between items-center">
+        <p class="text-[#159EEC]">Learn More</p>
+        <img src="../photo/icon/Vector (4).png" alt="" />
+      </div>
+    </section>
+    <br /><br /><br /><br />
+
+
+
+
+    <!-- black Doctor -->
+    <div class="w-250 h-62.5 m-auto flex justify-center items-center relative">
+      <div
+        class="absolute w-full z-20 h-59 top-0 bg-[url(../photo/img/blackDoctorw.png)] bg-cover"
+      ></div>
+      <div class="w-1/4 h-full bg-[#BFD2F8]"></div>
+      <div class="w-2/4 h-full bg-[#1F2B6C]"></div>
+      <div class="w-1/4 h-full bg-[#159EEC]"></div>
+    </div>
+    <br /><br />
+
+
+
+
+
+
+    <!-- care you believe in -->
+    <center class="text-[#159EEC] uppercase font-bold tracking-normal">
+      care you believe in
+    </center>
+    <center class="text-3xl font-serif text-[#1F2B6C] font-bold">
+      Our Services
+    </center>
+    <br /><br />
+
+    <section class="w-248 h-121 m-auto flex items-center justify-between">
+      <div
+        class="w-39.25 h-full border border-gray-400 rounded-[5px] flex flex-col"
+      >
+        <div class="w-full h-26.5 flex flex-col justify-center items-center">
+          <img src="../photo/img/bandage.png" alt="" />
+          <p>Free Checkup</p>
+        </div>
+        <div
+          class="w-full h-26.5 bg-[#1F2B6C] flex flex-col justify-center items-center"
+        >
+          <img src="../photo/img/bandage.png" alt="" />
+          <p class="text-white">Free Checkup</p>
+        </div>
+        <div class="w-full h-26.5 flex flex-col justify-center items-center">
+          <img src="../photo/img/bandage.png" alt="" />
+          <p>Free Checkup</p>
+        </div>
+        <div class="w-full h-26.5 flex flex-col justify-center items-center">
+          <img src="../photo/img/bandage.png" alt="" />
+          <p>Free Checkup</p>
+        </div>
+        <div
+          class="w-full h-14.5 rounded-[5px] flex justify-center items-center bg-[#1F2B6C]"
+        >
+          <p class="text-[#BFD2F8]">View All</p>
+        </div>
+      </div>
+
+      <div class="w-full h-full p-5">
+        <p class="font-sans font-bold text-[24px]">
+          A passion for putting patients first
+        </p>
+        <div class="w-full flex mt-3 h-30">
+          <div class="w-1/2 h-full">
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">A Passion for Healing</p>
+            </div>
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">All our best</p>
+            </div>
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">Always Caring</p>
+            </div>
+          </div>
+          <div class="w-1/2 h-full">
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">5-Star Care</p>
+            </div>
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">Believe in Us</p>
+            </div>
+            <div class="flex items-center mb-3">
+              <div class="w-5 h-5 bg-blue-500 rounded-full"></div>
+              <p class="text-xl ml-4">A Legacy of Excellence</p>
+            </div>
+          </div>
+        </div>
+        <p class="mb-10">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque placerat scelerisque tortor ornare ornare. Quisque placerat scelerisque tortor ornare ornare Convallis felis vitae tortor augue. Velit nascetur proin massa in. Consequat faucibus porttitor enim et.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque placerat scelerisque. Convallis felis vitae tortor augue. Velit nascetur proin massa in.</p>
+      </div>
+
+      <div class="w-81 h-full flex justify-between items-center flex-col gap-4">
+        <div class="w-full h-full bg-red-300 flex flex-col justify-between">
+          <div
+            class="h-full w-full bg-cover bg-[url(../photo/img/3wonmen.png)]"
+          ></div>
+          <div
+            class="flex h-3 w-full bg-green-700 items-center justify-between"
+          >
+            <div class="w-1/4 h-full bg-[#BFD2F8]"></div>
+            <div class="w-2/4 h-full bg-[#1F2B6C]"></div>
+            <div class="w-1/4 h-full bg-[#159EEC]"></div>
+          </div>
+        </div>
+        <div class="w-full h-full bg-blue-300">
+          <div
+            class="h-full w-full bg-cover bg-[url(../photo/img/checking.png)]"
+          ></div>
+          <div
+            class="flex h-3 w-full bg-green-700 items-center justify-between"
+          >
+            <div class="w-1/4 h-full bg-[#BFD2F8]"></div>
+            <div class="w-2/4 h-full bg-[#1F2B6C]"></div>
+            <div class="w-1/4 h-full bg-[#159EEC]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br /><br /><br />
+
+
+
+    <!-- alway caring -->
+    <center class="text-[#159EEC] uppercase font-bold tracking-normal">
+      alway caring
+    </center>
+    <center class="text-3xl font-serif text-[#1F2B6C] font-bold">
+      Our Specialties
+    </center>
+    <br /><br />
+
+
+
+
+    <!-- heart box -->
+    <section class="w-250 h-130 m-auto flex flex-wrap">
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 bg-[#1F2B6C] border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p class="text-[#159EEC]">Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+      <div
+        class="w-1/4 h-1/3 border border-blue-100 border-solid flex flex-col items-center justify-center"
+      >
+        <img src="../photo/icon/heart.png" alt="" />
+        <p>Neurology</p>
+      </div>
+    </section>
+    <br /><br /><br /><br />
+
+
+
+
+    <!-- book Appointment -->
+    <section
+      class="w-full h-137.5 bg-[url(../photo/img/bgform.jpg)] bg-cover flex justify-center items-center relative"
+    >
+      <div class="absolute w-full h-full z-1 top-0 bg-white/50"></div>
+      <div class="w-4/5 h-145 flex justify-center items-center">
+        <div class="w-1/2 h-112.5 z-2 p-30">
+          <p class="text-5xl text-[#159EEC] font-serif font-bold mb-3">
+            Book and Appointment
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+            placerat scelerisque tortor ornare ornare. Convallis felis vitae
+            tortor augue. Velit nascetur proin massa in. Consequat faucibus
+            porttitor enim et.
+          </p>
+        </div>
+        <div class="w-1/2 h-112.5 z-2">
+          <div class="w-2/3 h-full rounded-[7px] bg-red-400">
+            <div
+              class="w-full h-60 bg-[#1F2B6C] flex justify-center items-center flex-nowrap"
+            >
+              <div class="w-1/2 h-full">
+                <div
+                  class="w-full h-1/4 border-r border-b border-r-[#BFD2F8] border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Name</p>
+                </div>
+                <div
+                  class="w-full h-1/4 border-r border-b border-r-[#BFD2F8] border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Email</p>
+                </div>
+                <div
+                  class="w-full h-1/4 border-r border-b border-r-[#BFD2F8] border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Date</p>
+                  <img src="../photo/icon/arrowDown.png" alt="" />
+                </div>
+                <div
+                  class="w-full h-1/4 border-r border-b border-r-[#BFD2F8] border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Doctor</p>
+                  <img src="../photo/icon/arrowDown.png" alt="" />
+                </div>
+              </div>
+
+              <div class="w-1/2 h-full">
+                <div
+                  class="w-full h-1/4 border-b border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Gender</p>
+                  <img src="../photo/icon/arrowDown.png" alt="" />
+                </div>
+                <div
+                  class="w-full h-1/4 border-b border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Phone</p>
+                </div>
+                <div
+                  class="w-full h-1/4 border-b border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Time</p>
+                  <img src="../photo/icon/arrowDown.png" alt="" />
+                </div>
+                <div
+                  class="w-full h-1/4 border-b border-b-[#BFD2F8] pl-5 pr-5 flex justify-between items-center"
+                >
+                  <p class="text-[#BFD2F8]">Department</p>
+                  <img src="../photo/icon/arrowDown.png" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="w-full h-40 bg-[#1F2B6C] pt-5 pl-5">
+              <p class="text-[#BFD2F8]">Message</p>
+            </div>
+            <div
+              class="w-full h-12.5 bg-[#BFD2F8] flex justify-center items-center"
+            >
+              <p class="uppercase text-[#1F2B6C]">submit</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br /><br /><br />
+
+
+
+
+    <!-- better information -->
+    <center class="text-[#159EEC] uppercase font-bold tracking-normal">
+      better information, better health
+    </center>
+    <center class="text-3xl font-serif text-[#1F2B6C] font-bold">News</center>
+    <br /><br />
+    <div class="w-248.75 h-85 m-auto">
+      <div class="w-full h-42 flex flex-nowrap justify-between items-center">
+        <div class="w-121.25 h-40 bg-gray-50 flex justify-center items-center">
+          <div class="w-1/3 h-full">
+            <img src="../photo/img/doctor11.png" class="w-full h-full" alt="" />
+          </div>
+          <div class="w-2/3 h-full p-4">
+            <p class="text-[#159EEC]">Monday 05, September 2021 | By Author</p>
+            <p class="text-[20px]">
+              This Article’s Title goes Here, <br />but not too long.
+            </p>
+            <div class="w-20 h-5 mt-7.5 flex justify-between items-center">
+              <img src="../photo/icon/eye.png" alt="" />
+              <p>68</p>
+              <img src="../photo/icon/heart1.png" alt="" />
+              <p>68</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-121.25 h-40 bg-gray-50 flex justify-center items-center">
+          <div class="w-1/3 h-full">
+            <img src="../photo/img/doctor11.png" class="w-full h-full" alt="" />
+          </div>
+          <div class="w-2/3 h-full p-4">
+            <p class="text-[#159EEC]">Monday 05, September 2021 | By Author</p>
+            <p class="text-[20px]">
+              This Article’s Title goes Here, <br />but not too long.
+            </p>
+            <div class="w-20 h-5 mt-7.5 flex justify-between items-center">
+              <img src="../photo/icon/eye.png" alt="" />
+              <p>68</p>
+              <img src="../photo/icon/heart1.png" alt="" />
+              <p>68</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full h-42 flex flex-nowrap justify-between items-center">
+        <div class="w-121.25 h-40 bg-gray-50 flex justify-center items-center">
+          <div class="w-1/3 h-full">
+            <img src="../photo/img/doctor11.png" class="w-full h-full" alt="" />
+          </div>
+          <div class="w-2/3 h-full p-4">
+            <p class="text-[#159EEC]">Monday 05, September 2021 | By Author</p>
+            <p class="text-[20px]">
+              This Article’s Title goes Here, <br />but not too long.
+            </p>
+            <div class="w-20 h-5 mt-7.5 flex justify-between items-center">
+              <img src="../photo/icon/eye.png" alt="" />
+              <p>68</p>
+              <img src="../photo/icon/heart1.png" alt="" />
+              <p>68</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-121.25 h-40 bg-gray-50 flex justify-center items-center">
+          <div class="w-1/3 h-full">
+            <img src="../photo/img/doctor11.png" class="w-full h-full" alt="" />
+          </div>
+          <div class="w-2/3 h-full p-4">
+            <p class="text-[#159EEC]">Monday 05, September 2021 | By Author</p>
+            <p class="text-[20px]">
+              This Article’s Title goes Here, <br />but not too long.
+            </p>
+            <div class="w-20 h-5 mt-7.5 flex justify-between items-center">
+              <img src="../photo/icon/eye.png" alt="" />
+              <p>68</p>
+              <img src="../photo/icon/heart1.png" alt="" />
+              <p>68</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br /><br />
+
+      <center>
+        <div class="w-15 h-3 flex justify-between items-center">
+          <div class="w-3 h-3 bg-[#159EEC] rounded-[50%]"></div>
+          <div class="w-3 h-3 bg-[#1F2B6C] rounded-[50%]"></div>
+          <div class="w-3 h-3 bg-[#159EEC] rounded-[50%]"></div>
+        </div>
+      </center>
+    </div>
+    <br /><br /><br /><br />
+
+
+
+
+    <!-- get in touch -->
+    <section class="w-248 h-90.75 m-auto relative">
+      <center class="text-[#159EEC] uppercase font-bold tracking-normal">
+        get in touch
+      </center>
+      <center class="text-3xl font-serif text-[#1F2B6C] font-bold">
+        Contact
+      </center>
+      <div
+        class="absolute w-full h-4/6 bottom-0 flex items-end justify-between"
+      >
+        <div
+          class="w-58.25 h-58.25 bg-[#BFD2F8] flex-col justify-between content-around pl-7.5 text-[#1F2B6C] rounded-lg"
+        >
+          <img src="../photo/icon/phone.png" class="mb-2.5" alt="" />
+          <p class="uppercase font-bold">emergency</p>
+          <p>(237) 681-812-255</p>
+          <p>(237) 681-812-255</p>
+        </div>
+        <div
+          class="w-58.25 h-58.25 bg-[#1F2B6C] flex-col justify-between content-around pl-7.5 text-[#BFD2F8] rounded-lg"
+        >
+          <img src="../photo/icon/Group 178.png" class="mb-2.5" alt="" />
+          <p class="uppercase font-bold">Location</p>
+          <p>0123 Some place</p>
+          <p>9876 Some country</p>
+        </div>
+        <div
+          class="w-58.25 h-58.25 bg-[#BFD2F8] flex-col justify-between content-around pl-7.5 text-[#1F2B6C] rounded-lg"
+        >
+          <img src="../photo/icon/Group 177.png" class="mb-2.5" alt="" />
+          <p class="uppercase font-bold">working hours</p>
+          <p>Mon-Sat 09:00-20:00</p>
+          <p>Sunday Emergency only</p>
+        </div>
+        <div
+          class="w-58.25 h-58.25 bg-[#BFD2F8] flex-col justify-between content-around pl-7.5 text-[#1F2B6C] rounded-lg"
+        >
+          <img src="../photo/icon/Group 202.png" class="mb-2.5" alt="" />
+          <p class="uppercase font-bold">email</p>
+          <p>fildineeesoe@gmil.com</p>
+          <p>myebstudios@gmail.com</p>
+        </div>
+      </div>
+    </section>
+    <br /><br /><br /><br /><br />
+
+
+
+    
+    <!-- footer -->
+    <footer class="w-full h-106.75 bg-[#1F2B6C] pt-18.75">
+      <div
+        class="w-5/6 h-3/5 m-auto flex justify-between items-center border-b-2 border-solid border-[#BFD2F8]"
+      >
+        <div class="w-3/10 h-full">
+          <p class="text-[40px] font-serif text-[#BFD2F8]">MEDDICAL</p>
+          <p class="text-white">
+            Leading the Way in Medical <br />Execellence, Trusted Care.
+          </p>
+        </div>
+        <div class="w-2/10 h-full">
+          <p class="font-bold text-white">Important link</p>
+          <ul class="mt-8.75 text-white">
+            <li><a href="#">Appointment</a></li>
+            <li><a href="#">Doctors</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About us</a></li>
+          </ul>
+        </div>
+        <div class="w-3/10 h-full pl-30">
+          <p class="font-bold text-white">Contact us</p>
+          <ul class="mt-8.75 text-white">
+            <li><a href="#">Call: (237) 681-812-255</a></li>
+            <li><a href="#">Email: fildineesoe@gmail.com</a></li>
+            <li><a href="#">Address: 0123 Some place</a></li>
+            <li><a href="#">Some country</a></li>
+          </ul>
+        </div>
+        <div class="w-3/10 h-full pl-40">
+          <p class="font-bold text-white">Newsletter</p>
+          <button
+            class="w-68 h-12.5 bg-[#BFD2F8] rounded-[5px] flex justify-between mt-8.75 items-center pl-5 pr-5"
+          >
+            Enter your email address
+            <img src="../photo/icon/email.png" alt="" />
+          </button>
+        </div>
+      </div>
+      <div class="w-5/6 h-2/5 m-auto flex justify-between items-center">
+        <p class="text-white">
+          © 2021 Hospital's name All Rights Reserved by PNTEC-LTD
+        </p>
+        <div class="flex justify-between items-center w-25">
+          <a href="#">
+            <img src="../photo/icon/linkin.png" alt="" />
+          </a>
+          <a href="#">
+            <img src="../photo/icon/ig.png" alt="" />
+          </a>
+          <a href="#">
+            <img src="../photo/icon/fb.png" alt="" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
